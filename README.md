@@ -4,15 +4,9 @@
 
 <h2>🧑‍💻 Full-Stack Developer • Frontend Engineer • Backend Engineer</h2>
 
-<!-- <p>⚡ SYSTEM ONLINE | DARK MODE ACTIVATED</p> -->
-
 🌍 Portfolio: <a href="https://aakash-ja.vercel.app/">aakash-ja.vercel.app</a>
 
-<!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=800&color=00FF00&center=true&vCenter=true&width=750&lines=Critical+Mindset+%7C+Developer+Skills;Node.js+%7C+NestJS+%7C+React+%7C+NextJS+%7C+Angular;Microservices+%7C+Cloud+%7C+DSA;Building+Secure+and+Scalable+Systems;Think+%3E+Code+%3E+Hack+%3E+Build" /> -->
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2200&pause=900&color=000000&center=true&vCenter=true&width=750&lines=Critical+Mindset+%7C+Developer+Skills;Node.js+%7C+NestJS+%7C+React+%7C+NextJS+%7C+Angular;Microservices+%7C+Cloud+%7C+DSA;Building+Secure+and+Scalable+Systems;Think+%3E+Code+%3E+Build+%3E+Deploy" />
-
-
 
 </div>
 
@@ -20,23 +14,22 @@
 
 ## 🧠 About Me
 
-I’m a passionate Full-Stack Developer who loves designing and building scalable, secure, and high-performance digital systems.  
-I focus not just on writing code, but on solving real-world problems with clean architecture and smart logic.
+I’m a passionate Full-Stack Developer who enjoys designing and building scalable, secure, and high-performance digital systems.  
+I focus not only on writing code but on solving real-world problems using clean architecture and strong logical thinking.
 
-With a strong foundation in Data Structures, System Design, and modern web technologies, I enjoy working across the entire stack—from intuitive user interfaces to robust backend systems and cloud-based architectures.
+With a solid foundation in Data Structures, System Design, and modern web technologies, I work across the entire stack — from intuitive user interfaces to robust backend systems and cloud-based architectures.
 
-I believe in continuous learning, experimenting with new technologies, and pushing the limits of what software can achieve.  
-My goal is simple: **build impactful products that scale, perform, and inspire.**
+I believe in continuous learning, experimenting with new technologies, and building systems that are reliable, scalable, and impactful.
 
 🚀 Think deeply • Build smart • Scale globally
 
 - 🧑‍💻 Full-Stack Developer with strong logical mindset  
-- 🎨 Frontend Engineer skilled in building responsive, high-performance & user-centric interfaces  
-- ⚡ Specialized in scalable backend systems, REST APIs & microservices architecture  
-- 🧠 Strong foundation in DSA, system design & advanced problem solving  
+- 🎨 Frontend Engineer building responsive, high-performance user interfaces  
+- ⚡ Specialized in scalable backend systems, APIs & microservices architecture  
+- 🧠 Strong foundation in DSA, system design & problem solving  
 - 🏗️ Solid technical base in JavaScript, TypeScript, Node.js, React, Angular & modern web technologies  
 - ☁️ Microservices, Cloud & DevOps enthusiast (AWS, Docker, Firebase)  
-- 🚀 Turning ideas into powerful, scalable & secure digital products  
+- 🚀 Turning ideas into powerful, scalable digital products  
 
 ---
 
@@ -74,17 +67,16 @@ My goal is simple: **build impactful products that scale, perform, and inspire.*
 
 ---
 
-## 🎯 Skill Power Bars
+## 🎯 Skill Highlights
 
 ### 💻 Programming & Web
 ![HTML5](https://img.shields.io/badge/HTML5-90%25-0d1117?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-85%25-0d1117?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-88%25-0d1117?style=for-the-badge&logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-80%25-0d1117?style=for-the-badge&logo=typescript&logoColor=white)
+![NextJS](https://img.shields.io/badge/Angular-85%25-0d1117?style=for-the-badge&logo=next&logoColor=white)
 ![React](https://img.shields.io/badge/React-82%25-0d1117?style=for-the-badge&logo=react&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-75%25-0d1117?style=for-the-badge&logo=angular&logoColor=white)
-
----
 
 ### ⚙️ Backend & Architecture
 ![Node.js](https://img.shields.io/badge/Node.js-85%25-0d1117?style=for-the-badge&logo=node.js&logoColor=white)
@@ -93,16 +85,12 @@ My goal is simple: **build impactful products that scale, perform, and inspire.*
 ![Microservices](https://img.shields.io/badge/Microservices-70%25-0d1117?style=for-the-badge)
 ![Micro--Frontend](https://img.shields.io/badge/Micro--Frontend-68%25-0d1117?style=for-the-badge)
 
----
-
 ### 🗄️ Database & Cloud
 ![MySQL](https://img.shields.io/badge/MySQL-75%25-0d1117?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-70%25-0d1117?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-78%25-0d1117?style=for-the-badge&logo=mongodb&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-65%25-0d1117?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-72%25-0d1117?style=for-the-badge&logo=firebase&logoColor=white)
-
----
 
 ### 🧠 Other Skills
 ![DSA](https://img.shields.io/badge/DSA-80%25-0d1117?style=for-the-badge)
@@ -112,15 +100,24 @@ My goal is simple: **build impactful products that scale, perform, and inspire.*
 
 ---
 
-## 🚀 Projects
+## 📂 Featured Projects
 
-- 🎂 Birthday App – Interactive celebration web app
-- 💖 Anniversary App – Romantic interactive web project
-- ⏱️ Hours Calculator - Smart and simple web app to calculate working hours
-- ⚙️ CRUD with Prisma – Backend API with Node.js & Prisma
-- 📊 CDR Analysis – Python-based data analytics project
-- 🧠 Data Structure Code – DSA implementations
-- 🎮 Mini Python Projects – Fun Python games
+### 🛒 E-Commerce Platform
+A scalable full-stack e-commerce solution with product management, authentication, cart, checkout, admin panel, and secure payment workflows.
+
+### 🎵 Music Streaming Platform
+A modern web-based music application supporting audio streaming, playlists, user profiles, and responsive UI.
+
+### 🧩 CRM System
+A complete Customer Relationship Management system with lead tracking, customer management, analytics, and role-based access control.
+
+### 📊 Dashboard
+An advanced dashboard with real-time analytics, charts, user management, and system monitoring.  
+
+### 💼 SaaS Inventory & Finance Management
+A cloud-based SaaS platform for inventory tracking, financial reporting, billing, and business analytics.
+
+🔗 More scalable and innovative projects coming soon...
 
 ---
 
@@ -147,19 +144,13 @@ My goal is simple: **build impactful products that scale, perform, and inspire.*
 
 ---
 
-## 📈 Activity Graph
+## 🖤 Quotes
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aakash-Ja&theme=github-dark&hide_border=true" />
+> "Code is not just instructions for machines, it’s a language to shape the future."
 
----
+> "Build smart, scale fast, and let impact define your work."
 
-## 🖤 Quote
-
-> Code is not just instructions for machines, it’s a language to shape the future.
-
-> Build smart, scale fast, and let impact define your work.
-
-> Build silently, scale massively, and let your code speak.
+> "Build silently, scale massively, and let your code speak."
 
 ---
 
