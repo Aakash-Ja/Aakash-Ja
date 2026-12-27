@@ -22,7 +22,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=38bdf8&icon_color=38bdf8&count_private=true&include_all_commits=true
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=issues,contribs&custom_title=MERN%20%26%20Full-Stack%20Activity&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=38bdf8&icon_color=38bdf8&count_private=true&include_all_commits=true
           path: profile/stats.svg
           token: ${{ secrets.GH_PAT }}
 
@@ -41,9 +41,27 @@ jobs:
           path: profile/streak.svg
           token: ${{ secrets.GH_PAT }}
 
+      - name: Generate Activity Graph Card
+        uses: maurodesouza/github-readme-activity-graph-action@v1.1.1
+        with:
+          username: ${{ github.repository_owner }}
+          options: bg_color=0d1117&color=94a3b8&line=38bdf8&point=ffffff&area=true&area_color=0284c7&hide_border=true
+          output_path: profile/activity-graph.svg
+          token: ${{ secrets.GH_PAT }}
+
+      - name: Generate Profile Summary Cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: github_dark
+          TIME_ZONE: Asia/Kolkata
+          AUTO_PUSH: false
+
       - name: Commit updated SVG cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add profile/*.svg profile-summary-card-output/github_dark/*.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update dynamic github stats svgs [skip ci]" && git push)
