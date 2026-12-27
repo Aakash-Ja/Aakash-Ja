@@ -319,11 +319,11 @@ Requirements  ──▶  System Design  ──▶  API & Schema  ──▶  Buil
     </td>
   </tr>
   <tr>
-    <th align="center" colspan="2">Recent Momentum (Last 30 Days)</th>
+    <th align="center" colspan="2">Monthly Contributions (Last 12 Months)</th>
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="./profile/activity-graph.svg" alt="Recent Activity Graph (Last 30 Days)" width="98%" />
+      <img src="./profile/monthly-contributions.svg" alt="Monthly Contributions (Last 12 Months)" width="96%" />
     </td>
   </tr>
 </table>
