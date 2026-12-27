@@ -189,15 +189,15 @@ Requirements  ──▶  System Design  ──▶  API & DB Schema  ──▶  F
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-stats-extended.vercel.app/api?username=Aakash-Ja&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=38bdf8&icon_color=38bdf8&count_private=true" alt="Aakash's GitHub Stats" height="165" />
+      <img src="./profile/stats.svg" alt="Aakash's GitHub Stats" height="165" />
     </td>
     <td align="center" width="50%">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aakash-Ja&layout=compact&langs_count=8&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=38bdf8" alt="Top Languages" height="165" />
+      <img src="./profile/top-langs.svg" alt="Top Languages" height="165" />
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="https://github-readme-streak-stats.herokuapp.com?user=Aakash-Ja&theme=github-dark&background=0d1117&border=30363d&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" height="165" />
+      <img src="./profile/streak.svg" alt="GitHub Streak" height="165" />
     </td>
   </tr>
   <tr>
